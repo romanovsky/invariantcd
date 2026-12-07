@@ -14,4 +14,6 @@ The hardest part of an autonomous pipeline is keeping it stable so it does not f
 
 Trying to build this for everything at once would be unrealistic. To keep it grounded, the plan is to start small on a bounded domain, like an API gateway for a simple ad campaign management system, where auth rules, rate limits, budget caps, and rollout metrics are clear and easy to test.
 
+Full high-level overview on GitHub: https://github.com/romanovsky/invariantcd/blob/main/docs/High-level-overview.md
+
 Curious what others who have worked on large-scale CI/CD, formal methods, or AI-assisted systems think. I would love your feedback on the idea and where you see it breaking down first. Also, if you have links to good reads, papers, or projects on related topics, please share them in the comments.
